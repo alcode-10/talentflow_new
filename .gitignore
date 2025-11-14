@@ -1,0 +1,10 @@
+# Ignore build output
+talentflow-frontend/dist/
+
+# Ignore node modules
+backend/node_modules/
+talentflow-frontend/node_modules/
+
+# Ignore environment files
+backend/.env
+talentflow-frontend/.env
